@@ -1,6 +1,6 @@
 {
   "name": "dsh-kkrpc",
-  "version": "1.2.0",
+  "version": "1.2.2",
   "description": "Bidirectional RPC bridge plugin for DeepSeek Harness powered by kkRPC.",
   "author": "MrThanlon",
   "license": "MIT",
@@ -61,5 +61,9 @@
   },
   "dependencies": {
     "kkrpc": "^2.1.0"
+  },
+  "engines": {
+    "node": ">=24",
+    "dsh": "<1"
   }
 }
